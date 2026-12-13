@@ -26,6 +26,7 @@ header {
 
 .rest-name {
     color: #9A3B1F;
+    cursor: pointer;
 }
 
 .nav-btns button {
@@ -34,6 +35,7 @@ header {
     color: #2B2118;
     font-size: 1rem;
     font-weight: 600;
+    cursor: pointer;
 }
 
 #content {
