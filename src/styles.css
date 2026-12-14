@@ -107,7 +107,8 @@ header {
     color: #2B2118;
 }
 
-.hero-img {
+.hero-img,
+.about-pic {
     background-color: #E9DCC8;
     border-radius: 20px;
     color: #2B2118;
@@ -211,4 +212,82 @@ header {
 
 .dish-desc {
     color: #4A3D31;
+}
+
+* {
+    /* border: 1px solid; */
+}
+
+.about-master-container {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+    gap: 2em;
+}
+
+.about-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5em;
+    align-items: center;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    color: #2B2118;
+}
+
+.about-text span:nth-of-type(1) {
+    font-size: 2.5rem;
+    font-weight: 600;
+    font-family: serif;
+}
+
+.about-text span:nth-of-type(2) {
+    font-size: 0.85rem;
+    font-weight: 500;
+    font-family: sans-serif;
+    line-height: 25px;
+}
+
+.about-pic {
+    height: 100%;
+}
+
+.description-grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1.5em;
+
+    /* height: fit-content; */
+}
+
+.desc-cell {
+    border-top: 2px solid #9A3B1F;
+    width: 100%;
+    padding-top: 1em;
+
+    color: #2B2118;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.desc-cell span:nth-of-type(1) {
+    font-family: serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.desc-cell span:nth-of-type(2) {
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
 }
