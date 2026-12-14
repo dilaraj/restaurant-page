@@ -1,15 +1,17 @@
 import "./styles.css";
 import { PageLoad } from "./landing.js";
+import { MenuPage } from "./tabs/menu.js";
 
 const navButtons = document.querySelector(".nav-btns");
 const mainPage = document.querySelector("#content");
 const logo = document.querySelector(".rest-name");
 
-PageLoad();
+// PageLoad();
+MenuPage();
 
 navButtons.addEventListener('click', (event) => {
     if (event.target.matches('#menu-btn')) {
-        mainPage.innerHTML = "Menu Page";
+        MenuPage();
     } 
     else if (event.target.matches('#about-btn')) {
         mainPage.innerHTML = "About Page";

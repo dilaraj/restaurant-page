@@ -41,7 +41,7 @@ header {
 #content {
     flex: 1;
     display: flex;
-    padding: 8em 3em;
+    padding: 5em 3em;
 }
 
 .hero-container {
@@ -130,5 +130,85 @@ header {
     text-transform: uppercase;
     font-size: 1rem;
     font-family: sans-serif;
+    color: #4A3D31;
+}
+
+.menu-btn:hover,
+.menu-btn:active {
+    border-bottom: 2px solid #9A3B1F;
+}
+
+.menu-container {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.menu-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75em;
+    color: #2B2118;
+}
+
+.menu-heading span:nth-of-type(1) {
+    font-size: 4rem;
+    font-family: serif;
+    font-weight: 600;
+}
+
+.menu-heading span:nth-of-type(2) {
+    font-size: 1rem;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+.menu-content {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    justify-content: space-between;
+}
+
+.col {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+/* * {border: 1px solid;} */
+
+.menu-section {
+    width: 100%;
+    font-family: serif;
+    font-size: 1.5rem;
+    color: #9A3B1F;
+    font-weight: 600;
+    padding-bottom: 0.25em;
+    border-bottom: 0.5px solid #E4DACB;
+}
+
+.menu-item {
+    font-family: sans-serif;
+    font-size: 0.85rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.menu-item span{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    font-weight: 600;
+    color: #2B2118;
+}
+
+.dish-desc {
     color: #4A3D31;
 }
