@@ -8,8 +8,7 @@ const navButtons = document.querySelector(".nav-btns");
 const mainPage = document.querySelector("#content");
 const logo = document.querySelector(".rest-name");
 
-// PageLoad();
-ReservePage();
+PageLoad();
 
 navButtons.addEventListener('click', (event) => {
     if (event.target.matches('#menu-btn')) {
