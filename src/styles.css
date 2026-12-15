@@ -288,10 +288,9 @@ header {
 
 .reserve-container {
     width: 100%;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 2em;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3em;
 }
 
 .reserve-form {
@@ -312,4 +311,79 @@ header {
     font-size: 0.85rem;
     font-weight: 500;
     font-family: sans-serif;
+}
+
+.reserve-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.reserve-form form span {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: auto auto;
+    grid-auto-flow: column;
+    column-gap: 1em;
+}
+
+.reserve-form label {
+    font-size: 0.85rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 1em 0 0.5em;
+    color: #2B2118;
+}
+
+.reserve-form input {
+    border: 1px solid #8A7A6A;
+    border-radius: 5px;
+    padding: 0.65em;
+    font-family: sans-serif;
+    color: #2B2118;
+}
+
+.reserve-form input[type="submit"] {
+    margin-top: 1.5em;
+    padding: 0.5em 3em;
+    border-radius: 5px;
+
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+
+    background-color: #9A3B1F;
+    border: 2px solid #9A3B1F;
+    color: #FAF6EF;
+}
+
+.reserve-form input[type="submit"]:hover {
+    background-color: transparent;
+    color: #9A3B1F;
+}
+
+.reserve-rest-info {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    color: #4A3D31;
+
+    background-color: #E9DCC8;
+    padding: 1em;
+    border-radius: 10px;
+}
+
+.reserve-rest-info span:nth-child(odd) {
+    font-family: serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.reserve-rest-info span:nth-child(even) {
+    font-family: sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-bottom: 1em;
 }

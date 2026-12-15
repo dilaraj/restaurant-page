@@ -17,14 +17,23 @@ export const ReservePage = () => {
                         <label for="date">Date</label>
                         <input type="date" id="date" name="date">
 
-                        <label for="time">Date</label>
+                        <label for="time">Time</label>
                         <input type="time" id="time" name="time">
                     </span>
 
                     <input type="submit" value="Book">
                 </form>
             </div>
-            <div class="reserve-rest-info">info</div>
+            <div class="reserve-rest-info">
+                <span>Opening Hours</span>
+                <span>[opening hours]</span>
+
+                <span>Find Us</span>
+                <span>[your address]</span>
+
+                <span>Call Us</span>
+                <span>[phone number]</span>
+            </div>
         </div>
     `;
 }
